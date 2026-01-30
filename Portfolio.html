@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamali | Portfolio</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        .profile-img {
+            width: 160px;
+            height: 160px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #93c5fd;
+            margin-bottom: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        header {
+            background: linear-gradient(135deg, #2563eb, #1e40af);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            margin-top: 10px;
+        }
+
+        nav {
+            background: #020617;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav a {
+            color: #93c5fd;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #fff;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #60a5fa;
+        }
+
+        .card {
+            background: #020617;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            margin-bottom: 25px;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        ul li {
+            padding: 8px 0;
+        }
+
+        .skills span {
+            display: inline-block;
+            background: #1e40af;
+            padding: 12px 18px;
+            margin: 8px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            background: #020617;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+            font-size: 0.9rem;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1rem;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #1e40af;
+        }
+
+        .contact p {
+            margin: 8px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="image.jpg" alt="Kamali Photo" class=" ">
+        <h1>K. Kamali</h1>
+        <p>Computer Science Student | Python & Data Analysis Enthusiast</p>
+        <button onclick="showAlert()">Hire Me</button>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div class="card">
+            <p>
+                I am a computer student with a strong interest in Python and data analysis.
+                I am seeking opportunities to apply my technical skills in real-world projects
+                and continuously improve my knowledge in software development and analytics.
+                I value consistency, creativity, and team work.
+            </p>
+        </div>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <div class="card skills">
+            <span>MS Word</span>
+            <span>MS Excel</span>
+            <span>Basic Python</span>
+            <span>HTML</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Project</h2>
+        <div class="card">
+            <h3>Menstrual Tracker and Diagnosis</h3>
+            <p>
+                A project designed to help enchancing reproductive health with a Menstrual Teracker and Diagnosis ToolSupporting SDG 3(Good Health and Well-Being) and SDG 5(Gender Equality). A menstrual tracker website can significantly advance SDG 3 and SDG 5 by providing accessible health information and empowering individualswith data about thier own bodies.
+            </p>
+        </div>
+    </section>
+
+    <section id="certificates">
+        <h2>Certificates</h2>
+        <div class="card">
+            <ul>
+                <li>✔ NPTEL-RNA Biology Certification</li>
+                <li>✔ IBM-Artificial Intelligence of Fundamental Certification</li>
+                <li>✔ Microsoft-Fundamental of AI Concepts Certification</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="education">
+         <h2>Education</h2>
+          <div class="card">
+              <ul> 
+                  <li> BCA-Theivanai Ammal College For Women, Villupuram</li>
+                  <li> HSC-Sivasakthi Matric Higher Secondary School, Koliyanur</li>
+                  <li> SSLC-Sivasakthi Matric Higher Secondary School, Koliyanur</li>
+              </ul>
+          </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <div class="card contact">
+            <p><strong>Email:</strong> kamalikandhan58@gmail.com</p>
+            <p><strong>Phone:</strong> 7418244929</p>
+        </div>
+    </section>
+
+    <footer>
+        © 2025 Kamali | Portfolio Website
+    </footer>
+
+    <script>
+        function showAlert() {
+            alert("Thank you for your interest! You can contact me via email.");
+        }
+    </script>
+
+</body>
+</html>
